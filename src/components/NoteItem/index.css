@@ -1,0 +1,37 @@
+.list-item {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-height: 200px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  padding: 24px 16px;
+  overflow-y: scroll;
+}
+
+@media screen and (min-width: 768px) {
+  .list-item {
+    width: 31%;
+    min-width: 257px;
+    margin: 0px 8px 24px 8px;
+  }
+}
+
+.title {
+  color: #334155;
+  font-family: 'Roboto', sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  margin: 0;
+  line-height: 1.33;
+}
+
+.note {
+  color: #334155;
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+  margin: 0;
+  margin-top: 16px;
+  line-height: 24px;
+}
